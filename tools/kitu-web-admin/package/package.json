@@ -65,7 +65,7 @@
   "devDependencies": {
     "@sveltejs/package": "^3.0.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/three": "^0.187.0",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
