@@ -12,8 +12,8 @@ importers:
         specifier: file:../package
         version: file:../package(svelte@5.60.2)
       '@lucide/svelte':
-        specifier: ^1.88.0
-        version: 1.88.0(svelte@5.60.2)
+        specifier: ^1.89.0
+        version: 1.89.0(svelte@5.60.2)
     devDependencies:
       '@sveltejs/adapter-node':
         specifier: ^5.5.8
@@ -65,11 +65,6 @@ packages:
     resolution: {directory: ../package, type: directory}
     peerDependencies:
       svelte: ^5.0.0
-
-  '@lucide/svelte@1.88.0':
-    resolution: {integrity: sha512-Qk8ryAov44f/WUUc1JHHdglzq13xzlI9yeqbsxCsOQ2Q3w5JrjXLLbI24CI9RLoLIIOhaG9T51sC0rc2AZUQOg==}
-    peerDependencies:
-      svelte: ^5
 
   '@lucide/svelte@1.89.0':
     resolution: {integrity: sha512-O1343lq1/N/Iwi8z43ceUpa/7ZatvZYJf7EZNfCgQKlQ4pDXjpsDnEScpQDkDT8zFWCGdCYu+sET1503f/5nAw==}
@@ -913,10 +908,6 @@ snapshots:
       svelte: 5.60.2
       tailwind-merge: 3.7.3
       three: 0.187.0
-
-  '@lucide/svelte@1.88.0(svelte@5.60.2)':
-    dependencies:
-      svelte: 5.60.2
 
   '@lucide/svelte@1.89.0(svelte@5.60.2)':
     dependencies:
