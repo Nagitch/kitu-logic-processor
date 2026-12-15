@@ -71,6 +71,11 @@ packages:
     peerDependencies:
       svelte: ^5
 
+  '@lucide/svelte@1.91.0':
+    resolution: {integrity: sha512-o/xI0YhNkMQrsvfRsYpIvIqYa62Z/1R5nXnsHISLUBJGKG47esEPv5wssKdEuqB06Lb0l47ivXxoY/qYamUAHQ==}
+    peerDependencies:
+      svelte: ^5
+
   '@oxc-project/types@0.161.0':
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
 
@@ -903,13 +908,17 @@ snapshots:
 
   '@kitu/admin@file:../package(svelte@5.60.2)':
     dependencies:
-      '@lucide/svelte': 1.90.0(svelte@5.60.2)
+      '@lucide/svelte': 1.91.0(svelte@5.60.2)
       clsx: 2.1.1
       svelte: 5.60.2
       tailwind-merge: 3.7.3
       three: 0.187.0
 
   '@lucide/svelte@1.90.0(svelte@5.60.2)':
+    dependencies:
+      svelte: 5.60.2
+
+  '@lucide/svelte@1.91.0(svelte@5.60.2)':
     dependencies:
       svelte: 5.60.2
 
