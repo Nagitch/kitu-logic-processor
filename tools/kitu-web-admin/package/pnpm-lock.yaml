@@ -49,8 +49,8 @@ importers:
         specifier: ^8.4.3
         version: 8.4.3(@types/node@26.6.12)
       wasm-pack:
-        specifier: ^0.15.1
-        version: 0.15.1
+        specifier: ^0.15.2
+        version: 0.15.2
 
 packages:
 
@@ -475,8 +475,8 @@ packages:
   tailwind-merge@3.7.3:
     resolution: {integrity: sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==}
 
-  tar@7.5.22:
-    resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
+  tar@7.5.24:
+    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
   three@0.187.0:
@@ -545,8 +545,8 @@ packages:
       vite:
         optional: true
 
-  wasm-pack@0.15.1:
-    resolution: {integrity: sha512-PF9zzc5tBVwN0E4Vff9o4hXWbg2VMt8YBhA0CiJ+T98cn2i1ElXSs9Hww6ZCWOVn+Kke3WMSPNXDdlMn7DXvnA==}
+  wasm-pack@0.15.2:
+    resolution: {integrity: sha512-Yh6K+QdOmFRPCYVA2PXmFSccjyXV1rLAMGJ8sPrQpc6FyDK2Y791UEHPjzWiK5iw3BtM+o5zPFqecnq8jvv1MQ==}
     engines: {node: '>=16'}
     hasBin: true
 
@@ -888,7 +888,7 @@ snapshots:
 
   tailwind-merge@3.7.3: {}
 
-  tar@7.5.22:
+  tar@7.5.24:
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
       chownr: 3.0.0
@@ -923,9 +923,9 @@ snapshots:
     optionalDependencies:
       vite: 8.4.3(@types/node@26.6.12)
 
-  wasm-pack@0.15.1:
+  wasm-pack@0.15.2:
     dependencies:
-      tar: 7.5.22
+      tar: 7.5.24
 
   yallist@5.0.0: {}
 
