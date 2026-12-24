@@ -60,13 +60,13 @@
     "@lucide/svelte": "^1.91.0",
     "clsx": "^2.1.1",
     "tailwind-merge": "^3.7.3",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@sveltejs/package": "^3.0.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/node": "^26.6.12",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "svelte": "^5.61.0",
     "svelte-check": "^4.8.1",
     "typescript": "^6.0.3",
